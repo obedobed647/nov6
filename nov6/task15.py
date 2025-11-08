@@ -1,0 +1,5 @@
+maintext=input("enter:")
+old_char=input("character to replace:")
+new_char=input("new character:")
+result=maintext.replace(old_char,new_char)
+print("changed:",result)
